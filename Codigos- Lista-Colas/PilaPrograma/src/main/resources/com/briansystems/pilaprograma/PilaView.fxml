@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.briansystems.pilaprograma.MainController"
+      spacing="12">
+
+    <padding>
+        <Insets top="15" right="15" bottom="15" left="15"/>
+    </padding>
+
+    <!-- PILA -->
+    <Label text="PILA - Historial de acciones"
+           style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+    <HBox spacing="6">
+        <TextField fx:id="inputHistorial" promptText="Escribe una acción"/>
+        <Button text="Agregar" fx:id="btnAddHistorial"/>
+        <Button text="Deshacer" fx:id="btnUndo"/>
+    </HBox>
+
+    <TextArea fx:id="displayHistorial"
+              prefRowCount="4"
+              editable="false"/>
+
+    <Separator/>
+
+    <!-- COLA -->
+    <Label text="COLA - Cola de impresión"
+           style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+    <HBox spacing="6">
+        <TextField fx:id="inputDocumento" promptText="Documento"/>
+        <Button text="Enviar a imprimir" fx:id="btnEnqueueDoc"/>
+        <Button text="Imprimir" fx:id="btnDequeueDoc"/>
+    </HBox>
+
+    <TextArea fx:id="displayImpresion"
+              prefRowCount="4"
+              editable="false"/>
+
+</VBox>

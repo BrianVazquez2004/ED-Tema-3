@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml/1"
+      spacing="10">
+
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10"/>
+    </padding>
+
+    <Label text="PILA (Stack)" style="-fx-font-weight: bold;" />
+
+    <HBox spacing="5">
+        <TextField fx:id="inputStackField" promptText="Valor para push"/>
+        <Button text="Push"/>
+        <Button text="Pop"/>
+    </HBox>
+
+    <Label text="Contenido de la pila:"/>
+    <TextArea fx:id="stackDisplay" editable="false" prefRowCount="3" />
+
+    <Separator/>
+
+    <Label text="COLA (Queue)" style="-fx-font-weight: bold;" />
+
+    <HBox spacing="5">
+        <TextField fx:id="inputQueueField" promptText="Valor para enqueue"/>
+        <Button text="Enqueue"/>
+        <Button text="Dequeue"/>
+    </HBox>
+
+    <Label text="Contenido de la cola:"/>
+    <TextArea fx:id="queueDisplay" editable="false" prefRowCount="3" />
+
+</VBox>

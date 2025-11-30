@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.briansystems.navegadorlista.NavegadorController"
+      spacing="12"
+      prefWidth="600"
+      prefHeight="400">
+
+    <padding>
+        <Insets top="15" left="15" right="15" bottom="15"/>
+    </padding>
+
+    <Label text="Navegador Web"
+           style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+    <HBox spacing="10">
+        <TextField fx:id="txtUrl" promptText="Escribe una URL"/>
+        <Button text="Visitar" fx:id="btnVisitar" onAction="#visitarPagina"/>
+    </HBox>
+
+    <HBox spacing="10">
+        <Button text="Atrás" fx:id="btnAtras" onAction="#irAtras"/>
+        <Button text="Adelante" fx:id="btnAdelante" onAction="#irAdelante"/>
+    </HBox>
+
+    <Label fx:id="lblPaginaActual"
+           style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+</VBox>
